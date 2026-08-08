@@ -1,0 +1,35 @@
+{
+  "project": "The Time Machine Disaster",
+  "notes": {
+    "purpose": "Shared vocabulary for all three mini-games.",
+    "categories": 7,
+    "total_words": 97,
+    "castle_note": "Castle uses only the approved 35-word image subset below: 5 words from each category."
+  },
+  "categories": {
+    "food": ["apple", "banana", "burger", "cake", "cheese", "chocolate", "egg", "fish", "ice cream", "juice", "milk", "orange", "pizza", "sandwich", "tea"],
+    "animals": ["bird", "cat", "dog", "dolphin", "duck", "elephant", "frog", "horse", "monkey", "mouse", "rabbit", "sheep", "snake", "tiger", "zebra"],
+    "colours": ["black", "blue", "brown", "green", "grey", "orange", "pink", "purple", "red", "white", "yellow"],
+    "numbers": ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"],
+    "toys": ["ball", "ballerina", "balloon", "bike", "car", "doll", "LEGO", "puzzle", "robot", "teddy bear", "toy soldier", "yo-yo"],
+    "house": ["bath", "bathroom", "bed", "bedroom", "chair", "computer", "garden", "house", "kitchen", "lamp", "picture", "sofa", "table", "TV", "window"],
+    "actions": ["dance", "drink", "eat", "fly", "hop", "jump", "play", "read", "run", "see", "sing", "sit", "sleep", "swim"]
+  },
+  "castle_image_subset": {
+    "food": ["apple", "burger", "cake", "pizza", "juice"],
+    "animals": ["frog", "bird", "rabbit", "horse", "sheep"],
+    "colours": ["red", "blue", "green", "yellow", "purple"],
+    "numbers": ["one", "three", "five", "seven", "ten"],
+    "toys": ["ball", "doll", "robot", "puzzle", "bike"],
+    "house": ["bed", "chair", "lamp", "sofa", "window"],
+    "actions": ["run", "jump", "swim", "read", "sing"]
+  },
+  "recommended_castle_image_paths": {
+    "pattern": "assets/images/castle/vocabulary/{category}/{filename}.png",
+    "filename_rules": [
+      "lowercase English",
+      "use underscores instead of spaces",
+      "examples: ice_cream.png, toy_soldier.png, teddy_bear.png"
+    ]
+  }
+}
